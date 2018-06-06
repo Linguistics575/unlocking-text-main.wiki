@@ -3,13 +3,13 @@ There are a number of different tools provided to aid in scanning documents, mak
 ## Review Your Source Documents
 You should be starting with a series of scans of the source documents in some format. Most likely, these will be a collection of PDF files. Alternatively, they might be in the form of a single image file per page, possible JPEG, TIFF or PNG images.
 * Organize the source files into related areas.
-** Gather the PDF files into directories with related documents, preferably ones you will want to scan at the same time.
-** Gather the other image files into a directory for each document, so that all pages for one document are in one directory.
+- Gather the PDF files into directories with related documents, preferably ones you will want to scan at the same time.
+- Gather the other image files into a directory for each document, so that all pages for one document are in one directory.
 
 * Review the images for content and quality. Make notes of possible issues.
-** Look for hand-written annotations or underlining (these often interfere with scanning)
-** Check for sudden changes in font style or large amounts of decoration that might confuse the scanning process.
-** Note general image quality issues, such as poor lighting, poor focus, images taken at an angle, and so on.
+- Look for hand-written annotations or underlining (these often interfere with scanning)
+- Check for sudden changes in font style or large amounts of decoration that might confuse the scanning process.
+- Note general image quality issues, such as poor lighting, poor focus, images taken at an angle, and so on.
 
 ## Experiment On a Few Documents
 Extract images of sample pages, focusing mainly on ordinary-looking pages and any of the problem pages that you think might need to be tested. Instructions for extracting a few pages of a PDF file are in the [readme file](https://github.com/Linguistics575/unlocking-text-main/tree/master/util#user-guide) for the `/util` directory. If an image file is in TIFF or PNG format, save a JPEG copy using a standard graphics tool, such as Paint on Windows, Preview on Mac, or ImageMagick on Linux. 
