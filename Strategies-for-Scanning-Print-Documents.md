@@ -18,6 +18,12 @@ Hand-transcribe a page or two of documents whose quality you want to test. Use p
 
 Put the sample pages into a test directory and run the OCR scanning process on them. Instructions for scanning a collection of JPEG files are in the [technical notes](https://github.com/Linguistics575/unlocking-text-main/tree/master/util/scripts#technical-documentation) for the `util/scripts/` directory.
 
+There are options other than using the automation tools.
+
+On Linux, you can invoke the Tesseract OCR scanner through a user interface by invoking LIOS. See instructions for installing LIOS on your Linux machine [here](http://linuxg.net/how-to-install-lios-linux-intelligent-ocr-solution-1-9-1-on-the-most-popular-linux-systems/) if you do not already have it.
+
+On Mac or Windows, you might consider using ABBYY FineReader. This is a commercial tool that costs money to license, but is quite reliable. It is not as easy to automate as Tesseract, making it less handy for scanning dozens or hundreds of books at one time. Instructions for using FineReader and some supporting tools for the _Egyptian Gazette_ are in the [`util/finereader/`](https://github.com/Linguistics575/unlocking-text-main/tree/master/util/finereader) documentation.
+
 ## Check the Transcription Quality
 Use the [Word Error Rate (WER)](https://github.com/Linguistics575/unlocking-text-main/tree/master/evaluation/WER) tool to compare a page of the computer-scanned text to your "golden" copy of the same page. A word error rate of 20% or less is probably good enough to work with for analysis purposes. A word error rate of up to 35% might still be possible to work with. 
 
